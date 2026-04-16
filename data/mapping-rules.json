@@ -1,0 +1,85 @@
+{
+  "rules": [
+    {
+      "id": "rule-1",
+      "account": "ACME",
+      "building": "NY-Building-A",
+      "poNumber": "PO-2024-001",
+      "projectCategory": "Category A",
+      "isActive": true,
+      "createdAt": "2026-04-16T10:00:00Z",
+      "updatedAt": "2026-04-16T10:00:00Z"
+    },
+    {
+      "id": "rule-2",
+      "account": "ACME",
+      "building": "NY-Building-B",
+      "poNumber": "PO-2024-002",
+      "projectCategory": "Category B",
+      "isActive": true,
+      "createdAt": "2026-04-16T10:00:00Z",
+      "updatedAt": "2026-04-16T10:00:00Z"
+    },
+    {
+      "id": "rule-3",
+      "account": "TECH",
+      "building": "CA-Office-1",
+      "poNumber": "PO-2024-003",
+      "projectCategory": "Infrastructure",
+      "isActive": true,
+      "createdAt": "2026-04-16T10:00:00Z",
+      "updatedAt": "2026-04-16T10:00:00Z"
+    },
+    {
+      "id": "rule-4",
+      "account": "TECH",
+      "building": "CA-Office-2",
+      "poNumber": "PO-2024-004",
+      "projectCategory": "Infrastructure",
+      "isActive": true,
+      "createdAt": "2026-04-16T10:00:00Z",
+      "updatedAt": "2026-04-16T10:00:00Z"
+    },
+    {
+      "id": "rule-5",
+      "account": "GLOB",
+      "building": "UK-London",
+      "poNumber": "PO-2024-005",
+      "projectCategory": "Marketing",
+      "isActive": true,
+      "createdAt": "2026-04-16T10:00:00Z",
+      "updatedAt": "2026-04-16T10:00:00Z"
+    },
+    {
+      "id": "rule-6",
+      "account": "GLOB",
+      "building": "UK-Manchester",
+      "poNumber": "PO-2024-006",
+      "projectCategory": "Marketing",
+      "isActive": true,
+      "createdAt": "2026-04-16T10:00:00Z",
+      "updatedAt": "2026-04-16T10:00:00Z"
+    },
+    {
+      "id": "rule-7",
+      "account": "TEST",
+      "building": "Building-XYZ",
+      "poNumber": "PO-2024-099",
+      "projectCategory": "Consulting",
+      "isActive": true,
+      "createdAt": "2026-04-16T10:00:00Z",
+      "updatedAt": "2026-04-16T10:00:00Z"
+    },
+    {
+      "id": "rule-1776319329203",
+      "account": "UNK",
+      "building": "Mystery-Building",
+      "poNumber": "PO-2024-UNK",
+      "projectCategory": "Unknown Category",
+      "isActive": true,
+      "createdAt": "2026-04-16T06:02:09.203Z",
+      "updatedAt": "2026-04-16T06:02:09.203Z"
+    }
+  ],
+  "lastUpdated": "2026-04-16T06:02:09.203Z"
+}

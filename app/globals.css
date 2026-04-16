@@ -1,0 +1,118 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  html {
+    scroll-behavior: smooth;
+  }
+
+  body {
+    font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Arial, sans-serif;
+    font-size: 13px;
+    color: #333;
+    background-color: #e9ecef;
+    -webkit-font-smoothing: antialiased;
+  }
+}
+
+@layer components {
+  /* NS-style blue button */
+  .ns-btn {
+    @apply px-4 py-1.5 bg-[#1a6faf] text-white text-xs font-medium rounded-sm border border-[#1562a0] hover:bg-[#1562a0] transition-colors cursor-pointer;
+  }
+
+  .ns-btn-sm {
+    @apply px-3 py-1 bg-[#1a6faf] text-white text-xs font-medium rounded-sm border border-[#1562a0] hover:bg-[#1562a0] transition-colors cursor-pointer;
+  }
+
+  /* NS cancel/secondary button */
+  .ns-btn-secondary {
+    @apply px-4 py-1.5 bg-white text-[#333] text-xs font-medium rounded-sm border border-[#c5ccda] hover:bg-[#f5f5f5] transition-colors cursor-pointer;
+  }
+
+  /* NS-style link */
+  .ns-link {
+    @apply text-[#1a6faf] hover:text-[#1562a0] hover:underline cursor-pointer text-xs;
+  }
+
+  /* NS section header - collapsible dark navy bar */
+  .ns-section-header {
+    @apply flex items-center px-3 py-1.5 bg-[#607799] text-white text-xs font-bold cursor-pointer select-none;
+  }
+
+  /* NS portlet/card */
+  .ns-portlet {
+    @apply bg-white border border-[#c5ccda] rounded-sm shadow-sm overflow-hidden;
+  }
+
+  /* NS portlet header */
+  .ns-portlet-header {
+    @apply px-4 py-2 border-b border-[#c5ccda] flex items-center justify-between;
+    background-color: #f0f2f5;
+  }
+
+  /* NS table */
+  .ns-table {
+    @apply w-full border-collapse text-xs;
+  }
+
+  .ns-table th {
+    @apply px-3 py-2 text-left font-bold text-[#333] border-b border-[#c5ccda] bg-[#d3d9e3] whitespace-nowrap;
+  }
+
+  .ns-table td {
+    @apply px-3 py-2 text-[#333] border-b border-[#e5e8ed];
+  }
+
+  .ns-table tr:hover td {
+    background-color: #f0f4f8;
+  }
+
+  /* NS form field label */
+  .ns-label {
+    @apply block text-[11px] font-bold text-[#555] uppercase tracking-wide mb-0.5;
+  }
+
+  /* NS form input */
+  .ns-input {
+    @apply w-full px-2 py-1 text-xs border border-[#c5ccda] rounded-sm focus:outline-none focus:ring-1 focus:ring-[#1a6faf] focus:border-[#1a6faf] bg-white;
+  }
+
+  /* NS select dropdown */
+  .ns-select {
+    @apply w-full px-2 py-1 text-xs border border-[#c5ccda] rounded-sm focus:outline-none focus:ring-1 focus:ring-[#1a6faf] bg-white appearance-none;
+  }
+
+  /* Status badges */
+  .ns-badge-green {
+    @apply inline-block px-2 py-0.5 text-[10px] font-bold rounded-sm bg-green-100 text-green-800 border border-green-300;
+  }
+
+  .ns-badge-orange {
+    @apply inline-block px-2 py-0.5 text-[10px] font-bold rounded-sm bg-orange-100 text-orange-800 border border-orange-300;
+  }
+
+  .ns-badge-gray {
+    @apply inline-block px-2 py-0.5 text-[10px] font-bold rounded-sm bg-gray-100 text-gray-600 border border-gray-300;
+  }
+}
+
+/* Custom scrollbar */
+::-webkit-scrollbar {
+  width: 8px;
+  height: 8px;
+}
+
+::-webkit-scrollbar-track {
+  background: #e9ecef;
+}
+
+::-webkit-scrollbar-thumb {
+  background: #b0b8c5;
+  border-radius: 2px;
+}
+
+::-webkit-scrollbar-thumb:hover {
+  background: #8e97a6;
+}

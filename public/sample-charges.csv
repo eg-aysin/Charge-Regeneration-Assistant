@@ -1,0 +1,9 @@
+ChargeId,CustomerName,Account,Building,ProjectTask,Amount
+CHG-001,Acme Corp,ACME,NY-Building-A,Project Alpha,5000.00
+CHG-002,Acme Corp,ACME,NY-Building-B,Project Beta,3200.50
+CHG-003,TechStart Inc,TECH,CA-Office-1,Infrastructure,7500.00
+CHG-004,TechStart Inc,TECH,CA-Office-2,Infrastructure,2100.00
+CHG-005,Global Ltd,GLOB,UK-London,Marketing Campaign,4500.00
+CHG-006,Global Ltd,GLOB,UK-Manchester,Marketing Campaign,1800.00
+CHG-007,Unknown Corp,UNK,Mystery-Building,Project Gamma,6000.00
+CHG-008,Test Customer,TEST,Building-XYZ,Consulting,9500.00
